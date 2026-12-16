@@ -6,6 +6,7 @@ A responsive, dynamic personal portfolio and hobby website developed for the **W
 
 ## 📌 Project Overview
 
+* **Live Website:** [https://georgios-koliavras.freedev.app](https://georgios-koliavras.freedev.app)
 * **Author:** Georgios Koliavras
 * **Course:** Webdevelopment Technology
 * **Academic Year:** 2026/2027
@@ -23,6 +24,7 @@ This web application showcases a personal profile, athletic achievements, and en
 * Modular multi-page layout using reusable PHP partials (`includes/header.php`, `includes/footer.php`).
 * Dedicated **Hobbies & Passions page** (`about.php`) presenting competitive sports (10m Air Rifle Panhellenic Champion), club basketball (Athinaikos BC), and tech projects (WRO LEGO EV3 Robotics & IoT Weather Stations).
 * Embedded **Search Engine Optimization (SEO)** and Open Graph (`og:*`) meta tags for rich social media indexing and link previews.
+* Added a global browser tab favicon (`<link rel="icon">`) in `includes/header.php`.
 
 ### 2. CSS3 / Modern Styling
 * **Fluid & Responsive Layout:** Clean grid and flexbox alignment (`hobbies-grid`, `nav-container`) with responsive breakpoint handling.

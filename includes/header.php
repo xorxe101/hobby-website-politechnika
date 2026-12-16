@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio | Webdevelopment</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
     <!-- 1. Standard Search Engine Optimization (SEO) Meta Tags -->
     <meta name="description" content="Personal portfolio and hobby website for Webdevelopment Technology course at Opole University of Technology.">
     <meta name="keywords" content="portfolio, web development, politechnika opolska, hobby, html, css, js, php">
@@ -30,8 +31,8 @@
     <header>
         <div class="nav-container">
             <div class="brand-container">
-                <img src="assets/university_logo.png" alt="Politechnika Opolska" class="header-logo">
-                <span class="brand-text">Politechnika Opolska</span>
+                <img src="assets/university_logo_light.jpg" alt="Politechnika Opolska" class="header-logo logo-light">
+                <img src="assets/university_logo_dark.jpg" alt="Politechnika Opolska" class="header-logo logo-dark">
             </div>
             <div class="nav-links">
                 <a href="index.php">Home</a>
