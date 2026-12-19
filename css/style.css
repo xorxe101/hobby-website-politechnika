@@ -717,3 +717,395 @@ body.cookie-locked {
     flex-shrink: 0;          /* Αποτρέπει τη συμπίεση του κουμπιού από το flexbox */
     box-sizing: border-box;
 }
+/* --- CV / Bio Homepage Layout --- */
+.cv-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    max-width: 1020px;
+    width: 100%;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: var(--shadow);
+    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    text-align: left;
+}
+
+.cv-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-right: 2rem;
+    border-right: 1px solid var(--border);
+}
+
+.cv-name {
+    font-size: 1.55rem;
+    margin: 0.25rem 0 0.2rem 0;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+}
+
+.cv-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--primary);
+    margin: 0 0 1.5rem 0;
+}
+
+.cv-sidebar-section {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+.cv-sidebar-section h3 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-muted);
+    margin: 0 0 0.6rem 0;
+}
+
+.cv-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: var(--text-color);
+}
+
+.cv-list li {
+    margin-bottom: 0.45rem;
+    word-break: break-word;
+}
+
+.cv-list a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.cv-list a:hover {
+    text-decoration: underline;
+}
+
+.cv-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.cv-pills span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--primary);
+    border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.cv-contact-btn {
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+/* Main Content Column */
+.cv-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.cv-block h2 {
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--primary);
+    margin: 0 0 0.85rem 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.cv-block p {
+    font-size: 0.94rem;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--text-color);
+}
+
+.cv-item {
+    margin-bottom: 1.1rem;
+}
+
+.cv-item:last-child {
+    margin-bottom: 0;
+}
+
+.cv-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+    font-size: 0.98rem;
+}
+
+.cv-date {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--bg-color);
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+}
+
+.cv-subtitle {
+    color: var(--text-muted) !important;
+    font-size: 0.9rem !important;
+}
+
+.cv-item ul {
+    margin: 0.4rem 0 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--text-color);
+}
+
+.cv-item ul li {
+    margin-bottom: 0.3rem;
+}
+
+/* Mobile Responsive Stacking */
+@media (max-width: 768px) {
+    .cv-container {
+        grid-template-columns: 1fr;
+        padding: 1.75rem 1.25rem;
+    }
+
+    .cv-sidebar {
+        padding-right: 0;
+        padding-bottom: 1.5rem;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+}
+
+/* --- Expanded Homepage & Hobbies Sections --- */
+.cv-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+}
+
+.cv-stat-card {
+    background: var(--bg-color);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.85rem 0.65rem;
+    text-align: center;
+}
+
+.cv-stat-value {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 0.2rem;
+}
+
+.cv-stat-label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.tech-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.tech-group {
+    background: var(--bg-color);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+.tech-group h3 {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--text-muted);
+    margin: 0 0 0.65rem 0;
+}
+
+.cv-detail {
+    margin-top: 0.35rem !important;
+    font-size: 0.9rem !important;
+    color: var(--text-color) !important;
+}
+
+.cv-cta-inline {
+    margin-top: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: var(--bg-color);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.cv-cta-inline p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.cv-cta-inline .btn {
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Hobbies Page Extended Panels */
+.section-panel {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.section-panel-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-panel-header h2 {
+    font-size: 1.55rem;
+    margin: 0.5rem 0 0.35rem 0;
+    font-weight: 700;
+}
+
+.section-panel-header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.deep-dive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.deep-dive-card {
+    background: var(--bg-color);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.deep-dive-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.deep-dive-top h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.deep-dive-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--text-color);
+    flex-grow: 1;
+}
+
+.transfer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.1rem;
+}
+
+.transfer-card {
+    background: var(--bg-color);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.transfer-card h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1rem;
+    color: var(--primary);
+}
+
+.transfer-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--text-color);
+}
+
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.85rem;
+    flex-wrap: wrap;
+}
+
+.cta-actions .btn {
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .cv-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .transfer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .tech-stack-grid,
+    .deep-dive-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-cta-inline {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
